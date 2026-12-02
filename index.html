@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高科大二手教科書交換平台</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <div>
+                    <h1>高科大二手教科書交換平台</h1>
+                    <p>讓知識延續，讓好書找到下一位主人</p>
+                </div>
+            </div>
+            <span class="header-tag">NKUST BOOK EXCHANGE</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-label">STUDENT BOOK EXCHANGE</span>
+                <h2>讓每一本好書，<br>都能找到下一位讀者。</h2>
+                <p>搜尋需要的教科書，加入候補隊伍，等待書籍媒合。</p>
+                <a href="#book-section" class="hero-button">開始尋找書籍 ↓</a>
+            </div>
+            <div class="hero-decoration">📖</div>
+        </section>
+
+        <section class="instructions">
+            <h2>使用方式</h2>
+            <div class="instruction-grid">
+                <div class="instruction-item">
+                    <span>01</span>
+                    <h3>搜尋書籍</h3>
+                    <p>輸入書名或書籍編號。</p>
+                </div>
+                <div class="instruction-item">
+                    <span>02</span>
+                    <h3>加入候補</h3>
+                    <p>輸入姓名，加入候補隊伍。</p>
+                </div>
+                <div class="instruction-item">
+                    <span>03</span>
+                    <h3>等待媒合</h3>
+                    <p>依照先進先出 FIFO 順序媒合。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="book-section" class="book-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">BOOK COLLECTION</span>
+                    <h2>教科書列表</h2>
+                    <p>尋找你需要的課程教材。</p>
+                </div>
+                <span class="book-count" id="bookCount">載入中...</span>
+            </div>
+
+            <div class="search-area">
+                <span class="search-icon">🔍</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="搜尋書名、編號或分類..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <div id="bookList" class="book-grid">
+                <p class="loading-message">正在載入書籍資料...</p>
+            </div>
+        </section>
+
+        <section id="queuePanel" class="queue-panel hidden">
+            <div class="queue-heading">
+                <div>
+                    <span class="section-label">WAITING LIST</span>
+                    <h2 id="queueTitle">候補名單</h2>
+                    <p>按照加入時間依序排列。</p>
+                </div>
+                <button id="closeQueueButton" class="close-button">關閉 ✕</button>
+            </div>
+
+            <div id="queueList" class="queue-list"></div>
+        </section>
+
+        <section class="notice">
+            <span class="notice-icon">💡</span>
+            <div>
+                <h3>候補制度說明</h3>
+                <p>
+                    當書籍庫存為零時，買家可以加入候補名單。
+                    賣家釋出庫存後，系統會自動媒合第一順位的買家。
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>NKUST BOOK EXCHANGE</p>
+        <p>高科大二手教科書交換平台｜課程專題展示</p>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+
+</body>
+</html>

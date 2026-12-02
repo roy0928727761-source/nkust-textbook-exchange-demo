@@ -1,9 +1,9 @@
 
-// =========================================
+// ==========================================
 // 高科大二手教科書交換平台
 // GitHub Pages 靜態展示版
 // 使用 localStorage 儲存本機展示資料
-// =========================================
+// ==========================================
 
 const bookList = document.getElementById("bookList");
 const searchInput = document.getElementById("searchInput");
